@@ -448,3 +448,8 @@
 .td-footer img{
   margin-right:10px;
 }
+@media (min-width: 901px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  }
+}
